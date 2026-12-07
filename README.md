@@ -81,3 +81,16 @@ Todo 数据保存在 Tauri 应用数据目录的 `todos.json` 中。macOS 默认
 ## 版本
 
 当前版本：**v1.3.1** — 标签栏滚动与圆角选区，详见 [CHANGELOG.md](CHANGELOG.md)
+
+
+
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=Hisn00w%2FASu-skills&type=timeline&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Hisn00w/ASu-skills&type=timeline&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Hisn00w/ASu-skills&type=timeline&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Hisn00w/ASu-skills&type=timeline&legend=top-left" />
+ </picture>
+</a>
